@@ -1,0 +1,72 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Fraud Shield AI</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1>Shield AI</h1>
+        <p>Enter 30 transaction features for real-time analysis</p>
+        
+        <div class="input-section">
+            <textarea id="inputData" placeholder="Example: 0, -1.35, 2.11, ... (Paste 30 values)"></textarea>
+            <button onclick="predict()">Analyze Transaction</button>
+        </div>
+
+        <div id="resultCard" class="result-card hidden">
+            <h3 id="resultText"></h3>
+            <div class="progress-bar">
+                <div id="probFill" class="fill"></div>
+            </div>
+            <p id="probText"></p>
+        </div>
+    </div>
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html> -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shield AI | Advanced Detection</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="main-container">
+        <header>
+            <h1>Shield AI</h1>
+            <p>Precise Fraud Analysis Dashboard</p>
+        </header>
+
+        <div class="dashboard-grid">
+            <div class="card input-card">
+                <h3>Transaction Details</h3>
+                <div class="feature-grid" id="featureGrid">
+                    </div>
+                <div class="actions">
+                    <button class="btn-secondary" onclick="fillSample()">Load Sample</button>
+                    <button class="btn-primary" onclick="predict()">Analyze Transaction</button>
+                </div>
+            </div>
+
+            <div class="card result-card">
+                <h3>Analysis Result</h3>
+                <div id="placeholderText">Enter data and click analyze to see results.</div>
+                <div id="resultContent" class="hidden">
+                    <div id="statusIcon"></div>
+                    <h2 id="resultText"></h2>
+                    <div class="meter">
+                        <span id="probFill"></span>
+                    </div>
+                    <p id="probText"></p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
+
